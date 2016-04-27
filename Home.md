@@ -1,6 +1,6 @@
 ## Usage
 
-### Configuration
+### Model Declaration
 
 ```js
 var blogSchema = new AngularSchema({
